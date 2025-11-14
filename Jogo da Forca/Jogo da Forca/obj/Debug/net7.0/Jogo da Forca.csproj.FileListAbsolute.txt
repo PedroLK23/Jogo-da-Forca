@@ -1,0 +1,15 @@
+C:\Users\aluno\Desktop\Pedro INF8T\C#\AULA 05\Jogo da Forca\Jogo da Forca\bin\Debug\net7.0\Jogo da Forca.exe
+C:\Users\aluno\Desktop\Pedro INF8T\C#\AULA 05\Jogo da Forca\Jogo da Forca\bin\Debug\net7.0\Jogo da Forca.deps.json
+C:\Users\aluno\Desktop\Pedro INF8T\C#\AULA 05\Jogo da Forca\Jogo da Forca\bin\Debug\net7.0\Jogo da Forca.runtimeconfig.json
+C:\Users\aluno\Desktop\Pedro INF8T\C#\AULA 05\Jogo da Forca\Jogo da Forca\bin\Debug\net7.0\Jogo da Forca.dll
+C:\Users\aluno\Desktop\Pedro INF8T\C#\AULA 05\Jogo da Forca\Jogo da Forca\bin\Debug\net7.0\Jogo da Forca.pdb
+C:\Users\aluno\Desktop\Pedro INF8T\C#\AULA 05\Jogo da Forca\Jogo da Forca\obj\Debug\net7.0\Jogo da Forca.csproj.AssemblyReference.cache
+C:\Users\aluno\Desktop\Pedro INF8T\C#\AULA 05\Jogo da Forca\Jogo da Forca\obj\Debug\net7.0\Jogo da Forca.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aluno\Desktop\Pedro INF8T\C#\AULA 05\Jogo da Forca\Jogo da Forca\obj\Debug\net7.0\Jogo da Forca.AssemblyInfoInputs.cache
+C:\Users\aluno\Desktop\Pedro INF8T\C#\AULA 05\Jogo da Forca\Jogo da Forca\obj\Debug\net7.0\Jogo da Forca.AssemblyInfo.cs
+C:\Users\aluno\Desktop\Pedro INF8T\C#\AULA 05\Jogo da Forca\Jogo da Forca\obj\Debug\net7.0\Jogo da Forca.csproj.CoreCompileInputs.cache
+C:\Users\aluno\Desktop\Pedro INF8T\C#\AULA 05\Jogo da Forca\Jogo da Forca\obj\Debug\net7.0\Jogo da Forca.dll
+C:\Users\aluno\Desktop\Pedro INF8T\C#\AULA 05\Jogo da Forca\Jogo da Forca\obj\Debug\net7.0\refint\Jogo da Forca.dll
+C:\Users\aluno\Desktop\Pedro INF8T\C#\AULA 05\Jogo da Forca\Jogo da Forca\obj\Debug\net7.0\Jogo da Forca.pdb
+C:\Users\aluno\Desktop\Pedro INF8T\C#\AULA 05\Jogo da Forca\Jogo da Forca\obj\Debug\net7.0\Jogo da Forca.genruntimeconfig.cache
+C:\Users\aluno\Desktop\Pedro INF8T\C#\AULA 05\Jogo da Forca\Jogo da Forca\obj\Debug\net7.0\ref\Jogo da Forca.dll
